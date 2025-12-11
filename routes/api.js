@@ -11,7 +11,8 @@ const mongoose = require('mongoose');
 module.exports = function (app) {
 
   // Conexión a la base de datos (asegúrate de que DB esté en tu .env)
-  mongoose.connect(process.env.DB, { useNewUrlParser: true, useUnifiedTopology: true });
+ // CÓDIGO CORREGIDO
+mongoose.connect(process.env.DB);
 
   // Definición del Esquema y Modelo
   const bookSchema = new mongoose.Schema({
